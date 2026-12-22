@@ -11,7 +11,7 @@
 
 ---
 
-## Programa Beta Fechado (`v1.0.0-beta`)
+## Programa Beta Fechado (`v1.0.1-beta`)
 
 O **Terminal Captor** reúne captura em alta definição, decupagem visual com ondas sonoras, gravação de transmissões ao vivo e otimização calibrada em um único aplicativo portátil para Windows e macOS.
 
