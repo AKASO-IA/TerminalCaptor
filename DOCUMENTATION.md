@@ -1,7 +1,7 @@
 # Manual Oficial do Usuário — Terminal Captor
 
 **Desenvolvedor:** AKASO IA  
-**Versão:** `1.0.1-beta` (Windows & macOS)
+**Versão:** `1.0.2-beta` (Windows & macOS)
 
 ---
 
@@ -9,7 +9,7 @@
 
 * **Windows:** Baixe **`TerminalCaptor.exe`** e execute diretamente (portátil, sem instalação).
 * **macOS:** Baixe **`TerminalCaptor-macOS.zip`**, extraia a pasta e abra **`Iniciar_TerminalCaptor.command`**.
-* **Ativação:** Na primeira abertura, cole sua chave **`TC-STD-...`** (Standard Beta) ou **`TC-PRO-...`** (Studio Beta). Usuários Standard podem clicar no selo **`STANDARD • v1.0.1-beta`** no topo da janela para fazer upgrade instantâneo para Studio.
+* **Ativação:** Na primeira abertura, cole sua chave **`TC-STD-...`** (Standard Beta) ou **`TC-PRO-...`** (Studio Beta). Usuários Standard podem clicar no selo **`STANDARD • v1.0.2-beta`** no topo da janela para fazer upgrade instantâneo para Studio.
 
 ## 2. Captura Principal e Mini-Dock Flutuante
 
