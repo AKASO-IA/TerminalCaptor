@@ -25,4 +25,5 @@
 ## 4. Cache e Códigos de Diagnóstico
 
 * **Gerenciador de Cache:** Clique em **`Cache: X.X MB`** no rodapé para limpar imediatamente ou agendar limpeza automática a cada **24 horas**, **15 dias** ou **Manual**.
+* **Envio Direto de Relatos (Sem Login):** Clique no botão **`Reportar Erro`** no rodapé do aplicativo, descreva brevemente o ocorrido e clique em **Enviar Relatório** — o sistema anexa os dados técnicos automaticamente.
 * **Protocolo de Diagnóstico:** **`TC-101`** (instabilidade de rede), **`TC-102`** (sessão/conta necessária), **`TC-103`** (conteúdo restrito), **`TC-104`** (mídia indisponível), **`TC-105`** (falha local de disco).
