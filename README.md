@@ -3,15 +3,15 @@
   <h1>Terminal Captor — AKASO IA</h1>
   <p><strong>Suíte profissional de captura sem perda, estúdio visual de corte, clipador de lives ao vivo e transcodificação calibrada.</strong></p>
   <p>
-    <a href="https://github.com"><strong>Baixar Direto para Windows (.exe)</strong></a> •
-    <a href="https://github.com"><strong>Baixar Direto para macOS (.zip)</strong></a> •
+    <a href="https://github.com/AKASO-IA/TerminalCaptor/releases/download/v1.1.0/TerminalCaptor.exe"><strong>Baixar Direto para Windows (.exe)</strong></a> •
+    <a href="https://github.com/AKASO-IA/TerminalCaptor/releases/download/v1.0.2/TerminalCaptor-macOS.zip"><strong>Baixar para macOS (v1.0.2)</strong></a> •
     <a href="DOCUMENTATION.md"><strong>Manual Oficial</strong></a>
   </p>
 </div>
 
 ---
 
-## Programa Beta Fechado (`v1.0.2-beta`)
+## Programa Beta Fechado (`v1.1.0-beta` no Windows)
 
 O **Terminal Captor** reúne captura em alta definição, decupagem visual com ondas sonoras, gravação de transmissões ao vivo e otimização calibrada em um único aplicativo portátil para Windows e macOS.
 
