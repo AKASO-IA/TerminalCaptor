@@ -4,16 +4,16 @@
   <p><strong>Suíte profissional de captura sem perda, estúdio visual de corte, clipador de lives ao vivo e transcodificação calibrada.</strong></p>
   <p>
     <a href="https://github.com/AKASO-IA/TerminalCaptor/releases/download/v1.1.0/TerminalCaptor.exe"><strong>Baixar Direto para Windows (.exe)</strong></a> •
-    <a href="https://github.com/AKASO-IA/TerminalCaptor/releases/download/v1.1.0/TerminalCaptor-macOS.zip"><strong>Baixar para macOS (.zip)</strong></a> •
+    <!-- macos-download -->macOS em preparação<!-- /macos-download --> •
     <a href="DOCUMENTATION.md"><strong>Manual Oficial</strong></a>
   </p>
 </div>
 
 ---
 
-## Programa Beta Fechado (`v1.1.0-beta` no Windows e macOS)
+## Programa Beta Fechado (`v1.1.0-beta` no Windows)
 
-O **Terminal Captor** reúne captura em alta definição, decupagem visual com ondas sonoras, gravação de transmissões ao vivo e otimização calibrada em um único aplicativo portátil para Windows e macOS.
+O **Terminal Captor** reúne captura em alta definição, decupagem visual com ondas sonoras, gravação de transmissões ao vivo e otimização calibrada em um aplicativo portátil.
 
 > **Acesso Restrito:** Durante a fase Beta Fechado, a ativação exige uma **chave oficial emitida pela AKASO IA** (`Standard Beta` ou `Studio Beta`).
 
@@ -28,6 +28,5 @@ O **Terminal Captor** reúne captura em alta definição, decupagem visual com o
 | **Gravador e Clipador de Transmissões ao Vivo** | 🔒 | ✅ |
 | **Otimizador & Conversor Calibrado em Lote** | 🔒 | ✅ |
 
-## Instalação no macOS
 
-Extraia o ZIP e abra `Iniciar_TerminalCaptor.command`. O pacote contém os fontes Python e instala as dependências em um ambiente virtual na primeira execução. Requer Python 3 com Tk e venv. Para prévia de vídeo, instale libmpv, por exemplo com `brew install mpv`. Consulte `LEIA-ME-macOS.txt` no pacote.
+A versão macOS autônoma está em preparação. A distribuição será feita como aplicativo compilado.
