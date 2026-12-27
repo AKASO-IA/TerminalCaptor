@@ -3,15 +3,15 @@
   <h1>Terminal Captor — AKASO IA</h1>
   <p><strong>Suíte profissional de captura sem perda, estúdio visual de corte, clipador de lives ao vivo e transcodificação calibrada.</strong></p>
   <p>
-    <a href="https://github.com/AKASO-IA/TerminalCaptor/releases/download/v1.1.1/TerminalCaptor.exe"><strong>Baixar Direto para Windows (.exe)</strong></a> •
-    <!-- macos-download --><a href="https://github.com/AKASO-IA/TerminalCaptor/releases/download/v1.1.1/TerminalCaptor-macOS-arm64.zip"><strong>macOS Apple Silicon</strong></a> · <a href="https://github.com/AKASO-IA/TerminalCaptor/releases/download/v1.1.1/TerminalCaptor-macOS-x64.zip"><strong>macOS Intel</strong></a><!-- /macos-download --> •
+    <a href="https://github.com/AKASO-IA/TerminalCaptor/releases/download/v1.1.2/TerminalCaptor.exe"><strong>Baixar Direto para Windows (.exe)</strong></a> •
+    <!-- macos-download --><a href="https://github.com/AKASO-IA/TerminalCaptor/releases/download/v1.1.2/TerminalCaptor-macOS-arm64.zip"><strong>macOS Apple Silicon</strong></a> · <a href="https://github.com/AKASO-IA/TerminalCaptor/releases/download/v1.1.2/TerminalCaptor-macOS-x64.zip"><strong>macOS Intel</strong></a><!-- /macos-download --> •
     <a href="DOCUMENTATION.md"><strong>Manual Oficial</strong></a>
   </p>
 </div>
 
 ---
 
-## Programa Beta Fechado (`v1.1.1-beta` para Windows e macOS)
+## Programa Beta Fechado (`v1.1.2-beta` para Windows e macOS)
 
 O **Terminal Captor** reúne captura em alta definição, decupagem visual com ondas sonoras, gravação de transmissões ao vivo e otimização calibrada em um aplicativo portátil.
 
