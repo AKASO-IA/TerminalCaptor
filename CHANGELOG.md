@@ -1,10 +1,14 @@
 # Notas de versão
 
-## 1.1.1-beta — em preparação
+## 1.1.1-beta
 
 - Modelo de transcrição incluído no pacote compilado.
 - Correção da consulta de atualizações no GitHub.
-- Empacotamento macOS nativo em preparação. Publicação exige os dois aplicativos compilados.
+- Aplicativos compilados para Windows e macOS, com dependências de mídia e transcrição incluídas.
+- Pacotes separados para macOS Apple Silicon e Intel.
+- Botão para localizar arquivos identificados como duplicados na janela principal e no dock, selecionando o item no Explorador ou Finder.
+- Controles do Studio visíveis na edição Standard, com acesso bloqueado e indicação da edição necessária.
+- A atualização a partir de versões anteriores com o atualizador defeituoso exige uma instalação manual desta versão.
 
 ## 1.1.0-beta
 
