@@ -1,14 +1,14 @@
 # Manual Oficial do Usuário — Terminal Captor
 
 **Desenvolvedor:** AKASO IA  
-**Versão:** `1.1.0-beta` (Windows); macOS autônomo em preparação
+**Versão:** `1.1.1-beta` (Windows e macOS)
 
 ---
 
 ## 1. Instalação e Ativação
 
 * **Windows:** Baixe **`TerminalCaptor.exe`** e execute diretamente (portátil, sem instalação).
-* **macOS:** O aplicativo autônomo está em preparação. O pacote anterior de fontes foi removido.
+* **macOS:** Baixe o ZIP para Apple Silicon ou Intel, extraia e abra `Terminal Captor.app`.
 * **Ativação:** Na primeira abertura, cole sua chave **`TC-STD-...`** (Standard Beta) ou **`TC-PRO-...`** (Studio Beta). Usuários Standard podem clicar no selo de versão no topo da janela para fazer upgrade para Studio.
 
 ## 2. Captura Principal e Mini-Dock Flutuante
@@ -17,6 +17,10 @@
 * **Mini-Dock (Disparo Rápido):** Com a chave **Disparo Rápido** ativa, copiar qualquer link compatível (`Ctrl + C`) abre um painel flutuante no canto inferior direito com prévia visual e download em 1 clique.
 
 ## 3. Recursos Exclusivos Studio Beta
+
+Os controles Studio também aparecem na edição Standard. Ao acioná-los, o programa indica que o recurso exige a edição Studio e mantém a função bloqueada.
+
+Quando um download já existe, a janela principal e o Mini-Dock oferecem **Localizar arquivo**. O botão abre a pasta com o arquivo selecionado no Explorador ou Finder.
 
 * **Estúdio Visual de Corte:** Ative **Cortar Trechos** para abrir o reprodutor integrado com forma de onda sonora (`waveform`) e transcrição clicável, marcando múltiplos trechos antes mesmo de baixar o vídeo inteiro.
 * **Clipador de Lives ao Vivo:** Ative **Gravar Live ao Vivo** para abrir o painel flutuante sempre no topo (`AO VIVO`) com cronômetro em tempo real. Use **Salvar Corte** para salvar blocos instantâneos em pasta dedicada sem interromper a gravação.
