@@ -1,7 +1,7 @@
 # Manual Oficial do Usuário — Terminal Captor
 
 **Desenvolvedor:** AKASO IA  
-**Versão:** `1.1.1-beta` (Windows e macOS)
+**Versão:** `1.1.2-beta` (Windows e macOS)
 
 ---
 
@@ -21,6 +21,8 @@
 Os controles Studio também aparecem na edição Standard. Ao acioná-los, o programa indica que o recurso exige a edição Studio e mantém a função bloqueada.
 
 Quando um download já existe, a janela principal e o Mini-Dock oferecem **Localizar arquivo**. O botão abre a pasta com o arquivo selecionado no Explorador ou Finder.
+
+A detecção confere o conteúdo do arquivo e repete a verificação ao localizá-lo. Arquivos renomeados na pasta de destino podem ser encontrados pelo conteúdo. Registros antigos sem identificação de origem nos metadados não confirmam duplicidade e permitem baixar novamente.
 
 * **Estúdio Visual de Corte:** Ative **Cortar Trechos** para abrir o reprodutor integrado com forma de onda sonora (`waveform`) e transcrição clicável, marcando múltiplos trechos antes mesmo de baixar o vídeo inteiro.
 * **Clipador de Lives ao Vivo:** Ative **Gravar Live ao Vivo** para abrir o painel flutuante sempre no topo (`AO VIVO`) com cronômetro em tempo real. Use **Salvar Corte** para salvar blocos instantâneos em pasta dedicada sem interromper a gravação.
