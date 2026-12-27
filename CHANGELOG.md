@@ -1,5 +1,12 @@
 # Notas de versão
 
+## 1.1.2-beta
+
+- Verificação do conteúdo dos arquivos duplicados antes de bloquear downloads e ao localizar arquivos.
+- Seleção do arquivo correspondente no Explorador do Windows e no Finder.
+- Fila de downloads e botão Limpar Lista reunidos em um único painel.
+- Correção do selo de versão na tela de abertura para exibir Beta uma única vez.
+
 ## 1.1.1-beta
 
 - Modelo de transcrição incluído no pacote compilado.
