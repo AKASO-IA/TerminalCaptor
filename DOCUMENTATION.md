@@ -1,14 +1,14 @@
 # Manual Oficial do Usuário — Terminal Captor
 
 **Desenvolvedor:** AKASO IA  
-**Versão:** `1.1.0-beta` (Windows) e `1.0.2-beta` (macOS)
+**Versão:** `1.1.0-beta` (Windows e macOS)
 
 ---
 
 ## 1. Instalação e Ativação
 
 * **Windows:** Baixe **`TerminalCaptor.exe`** e execute diretamente (portátil, sem instalação).
-* **macOS:** Baixe **`TerminalCaptor-macOS.zip`**, extraia a pasta e abra **`Iniciar_TerminalCaptor.command`**.
+* **macOS:** Baixe **`TerminalCaptor-macOS.zip`**, extraia o arquivo e abra **`Iniciar_TerminalCaptor.command`**. Requer Python 3 com Tk e venv. O inicializador instala as dependências em um ambiente virtual. Para prévia de vídeo, instale libmpv, por exemplo com `brew install mpv`. Se necessário, execute `/bin/bash Iniciar_TerminalCaptor.command` no Terminal.
 * **Ativação:** Na primeira abertura, cole sua chave **`TC-STD-...`** (Standard Beta) ou **`TC-PRO-...`** (Studio Beta). Usuários Standard podem clicar no selo de versão no topo da janela para fazer upgrade para Studio.
 
 ## 2. Captura Principal e Mini-Dock Flutuante
